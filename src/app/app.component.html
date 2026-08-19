@@ -1,0 +1,101 @@
+<header [class.scrolled]="scrolled()">
+  <a class="brand" href="#top" aria-label="Yasin Digital Ventures home">
+    <span class="brand-mark">YD</span><span>YASIN DIGITAL<small>VENTURES LTD</small></span>
+  </a>
+  <button class="menu-button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-label="Toggle navigation"><span></span><span></span></button>
+  <nav [class.open]="menuOpen()">
+    <a href="#about" (click)="closeMenu()">About</a><a href="#services" (click)="closeMenu()">Services</a><a href="#solutions" (click)="closeMenu()">Solutions</a><a href="#projects" (click)="closeMenu()">Projects</a>
+    <a class="nav-cta" href="#contact" (click)="closeMenu()">Start a project <span>↗</span></a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-image" src="assets/images/hero-digital-platform.png" alt="Abstract connected digital platform and cloud infrastructure">
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow"><span></span> Digital solutions for ambitious businesses</p>
+      <h1>Technology that moves your <em>business forward.</em></h1>
+      <p class="hero-copy">We design, build and support practical digital solutions—from strategy and software to e-commerce and secure web platforms.</p>
+      <div class="hero-actions"><a class="button primary" href="#services">Explore our services <span>↓</span></a><a class="text-link" href="#contact">Discuss your project <span>↗</span></a></div>
+    </div>
+    <div class="hero-stats"><div><strong>6</strong><span>Core service areas</span></div><div><strong>360°</strong><span>Digital capability</span></div><div><strong>1:1</strong><span>Tailored approach</span></div></div>
+  </section>
+
+  <section class="intro" id="about">
+    <p class="section-label">Who we are</p>
+    <div><h2>Technology should solve real problems—not create new ones.</h2><p>Yasin Digital Ventures is a technology company focused on turning complex requirements into clear, dependable digital solutions. We combine strategic thinking, strong engineering and a practical business mindset.</p><a class="arrow-link" href="#contact">Work with us <span>↗</span></a></div>
+  </section>
+
+  <section class="company-values">
+    <article><span>Our mission</span><h3>Turn technology requirements into useful, lasting business solutions.</h3></article>
+    <article><span>Our vision</span><h3>Help organisations grow confidently through practical digital innovation.</h3></article>
+    <article><span>Why Yasin Digital</span><h3>Direct collaboration, tailored thinking and dependable delivery at every stage.</h3></article>
+  </section>
+
+  <section class="services" id="services">
+    <div class="section-head"><div><p class="section-label light">What we do</p><h2>One partner.<br><em>Endless possibilities.</em></h2></div><p>Flexible expertise for every stage of your digital journey—from the first strategic decision to launch and ongoing growth.</p></div>
+    <div class="service-grid">
+      <article *ngFor="let service of services">
+        <img [src]="service.image" [alt]="service.title + ' technology illustration'" loading="lazy">
+        <div class="service-body"><span>{{ service.number }}</span><h3>{{ service.title }}</h3><p>{{ service.description }}</p><a href="#contact" [attr.aria-label]="'Enquire about ' + service.title">↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <p class="section-label">Why choose us</p>
+    <div class="why-grid"><article><strong>Business first</strong><p>Every technical choice starts with the outcome your organisation needs.</p></article><article><strong>Made to fit</strong><p>Solutions shaped around your users, workflows and existing systems.</p></article><article><strong>Modern by design</strong><p>Secure, maintainable technology chosen for performance and longevity.</p></article><article><strong>Ready to scale</strong><p>Flexible foundations that can evolve with new products and opportunities.</p></article><article><strong>Ongoing support</strong><p>A dependable technology partner beyond launch and handover.</p></article></div>
+  </section>
+
+  <section class="approach" id="solutions">
+    <div class="approach-title"><p class="section-label">How we work</p><h2>Clear thinking.<br><em>Confident delivery.</em></h2></div>
+    <div class="steps">
+      <article><span>01</span><div><h3>Discover</h3><p>We listen, map your goals and define what success looks like before making technical decisions.</p></div></article>
+      <article><span>02</span><div><h3>Design</h3><p>We shape the experience and architecture around your users, operations and growth plans.</p></div></article>
+      <article><span>03</span><div><h3>Build</h3><p>We develop with quality, security and performance at the centre of every release.</p></div></article>
+      <article><span>04</span><div><h3>Grow</h3><p>We support, refine and extend your platform as your needs and opportunities evolve.</p></div></article>
+    </div>
+  </section>
+
+  <section class="industries">
+    <div><p class="section-label">Solutions for every sector</p><h2>Built around the need—not restricted by an industry.</h2></div>
+    <div class="industry-list"><span>Growing businesses</span><span>Entrepreneurs</span><span>E-commerce brands</span><span>Organisations</span><span>Communities</span><span>Internal teams</span></div>
+  </section>
+
+  <section class="capabilities" id="work">
+    <div><p class="section-label light">Built for business</p><h2>Digital foundations that are ready for what comes next.</h2><p>Every solution is designed to be useful today and adaptable tomorrow—with thoughtful user experience, dependable engineering and room to grow.</p></div>
+    <ul><li><span>01</span>Responsive by default</li><li><span>02</span>Secure & dependable</li><li><span>03</span>Fast & discoverable</li><li><span>04</span>Simple to manage</li><li><span>05</span>Designed to scale</li></ul>
+  </section>
+
+  <section class="projects" id="projects">
+    <div class="section-head project-head"><div><p class="section-label">Portfolio</p><h2>Work that creates measurable progress.</h2></div><p>Case studies are ready to be populated as approved project material becomes available.</p></div>
+    <div class="project-grid">
+      <article><span>Representative project 01</span><h3>Commerce platform</h3><p>Online storefront, payments, inventory workflows and performance optimisation.</p><ul><li>E-commerce</li><li>Integrations</li><li>UX</li></ul></article>
+      <article><span>Representative project 02</span><h3>Business operations portal</h3><p>A secure role-based workspace connecting people, processes and reporting.</p><ul><li>Web portal</li><li>Custom software</li><li>Cloud</li></ul></article>
+      <article><span>Representative project 03</span><h3>Digital product launch</h3><p>Product strategy, scalable application development and launch support.</p><ul><li>Consultancy</li><li>Software</li><li>Publishing</li></ul></article>
+    </div>
+    <p class="portfolio-guidance"><strong>Case study format:</strong> Project name · Overview · Solution · Services used · Technology · Results · Images · Project link</p>
+  </section>
+
+  <section class="technology">
+    <div><p class="section-label light">Technology & delivery</p><h2>Modern practices, integrated from the start.</h2></div>
+    <div class="tech-grid"><span>Accessible responsive interfaces</span><span>Secure forms & spam protection</span><span>Clean URLs & metadata controls</span><span>Performance & image optimisation</span><span>Analytics & search readiness</span><span>Maintainable content management</span><span>Integrations & cloud platforms</span><span>Testing, backups & handover</span></div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-copy"><p class="section-label">Start a conversation</p><h2>Have an idea?<br><em>Let’s make it real.</em></h2><p>Tell us what you are working on. We’ll help you find the clearest path forward.</p><div class="contact-note"><span>↗</span><p><strong>Prefer email?</strong><br>hello&#64;yasindigital.com</p></div></div>
+    <form (ngSubmit)="submitForm()" *ngIf="!submitted(); else success">
+      <label>Your name<input name="name" required placeholder="Jane Smith"></label>
+      <label>Work email<input type="email" name="email" required placeholder="jane@company.com"></label>
+      <label>How can we help?<select name="service"><option>IT consultancy</option><option>Custom software</option><option>E-commerce</option><option>Web portal</option><option>Digital product</option><option>Something else</option></select></label>
+      <label>Tell us about your project<textarea name="message" rows="4" required placeholder="A short overview of your goals..."></textarea></label>
+      <button class="button primary" type="submit">Send enquiry <span>↗</span></button>
+    </form>
+    <ng-template #success><div class="success"><span>✓</span><h3>Thank you.</h3><p>Your enquiry is ready to be connected to your preferred form service or backend.</p></div></ng-template>
+  </section>
+</main>
+
+<section class="legal" id="privacy"><h2>Privacy & legal</h2><p>This website will include the company-approved privacy policy, cookie information and legal wording before launch. Contact details, domain information, portfolio examples and final brand files are also pending company confirmation.</p></section>
+
+<footer><a class="brand" href="#top"><span class="brand-mark">YD</span><span>YASIN DIGITAL<small>VENTURES LTD</small></span></a><p>IT consultancy · Software · E-commerce · Web platforms</p><div><a href="#privacy">Privacy & legal</a><a href="#top">Back to top ↑</a><span>© 2026 Yasin Digital Ventures Ltd</span></div></footer>
