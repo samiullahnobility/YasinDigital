@@ -1,6 +1,6 @@
 <header [class.scrolled]="scrolled()">
   <a class="brand" href="#top" aria-label="Yasin Digital Ventures home">
-    <span class="brand-mark">YD</span><span>YASIN DIGITAL<small>VENTURES LTD</small></span>
+    <img class="brand-mark" src="assets/images/logo.png" alt="Yasin Digital Ventures logo"><span>YASIN DIGITAL<small>VENTURES LTD</small></span>
   </a>
   <button class="menu-button" (click)="toggleMenu()" [attr.aria-expanded]="menuOpen()" aria-label="Toggle navigation"><span></span><span></span></button>
   <nav [class.open]="menuOpen()">
@@ -38,7 +38,7 @@
     <div class="service-grid">
       <article *ngFor="let service of services">
         <img [src]="service.image" [alt]="service.title + ' technology illustration'" loading="lazy">
-        <div class="service-body"><span>{{ service.number }}</span><h3>{{ service.title }}</h3><p>{{ service.description }}</p><a href="#contact" [attr.aria-label]="'Enquire about ' + service.title">↗</a></div>
+        <div class="service-body"><h3>{{ service.title }}</h3><p>{{ service.description }}</p><a href="#contact" [attr.aria-label]="'Enquire about ' + service.title">↗</a></div>
       </article>
     </div>
   </section>
@@ -51,10 +51,10 @@
   <section class="approach" id="solutions">
     <div class="approach-title"><p class="section-label">How we work</p><h2>Clear thinking.<br><em>Confident delivery.</em></h2></div>
     <div class="steps">
-      <article><span>01</span><div><h3>Discover</h3><p>We listen, map your goals and define what success looks like before making technical decisions.</p></div></article>
-      <article><span>02</span><div><h3>Design</h3><p>We shape the experience and architecture around your users, operations and growth plans.</p></div></article>
-      <article><span>03</span><div><h3>Build</h3><p>We develop with quality, security and performance at the centre of every release.</p></div></article>
-      <article><span>04</span><div><h3>Grow</h3><p>We support, refine and extend your platform as your needs and opportunities evolve.</p></div></article>
+      <article><div><h3>Discover</h3><p>We listen, map your goals and define what success looks like before making technical decisions.</p></div></article>
+      <article><div><h3>Design</h3><p>We shape the experience and architecture around your users, operations and growth plans.</p></div></article>
+      <article><div><h3>Build</h3><p>We develop with quality, security and performance at the centre of every release.</p></div></article>
+      <article><div><h3>Grow</h3><p>We support, refine and extend your platform as your needs and opportunities evolve.</p></div></article>
     </div>
   </section>
 
@@ -65,15 +65,15 @@
 
   <section class="capabilities" id="work">
     <div><p class="section-label light">Built for business</p><h2>Digital foundations that are ready for what comes next.</h2><p>Every solution is designed to be useful today and adaptable tomorrow—with thoughtful user experience, dependable engineering and room to grow.</p></div>
-    <ul><li><span>01</span>Responsive by default</li><li><span>02</span>Secure & dependable</li><li><span>03</span>Fast & discoverable</li><li><span>04</span>Simple to manage</li><li><span>05</span>Designed to scale</li></ul>
+    <ul><li>Responsive by default</li><li>Secure & dependable</li><li>Fast & discoverable</li><li>Simple to manage</li><li>Designed to scale</li></ul>
   </section>
 
   <section class="projects" id="projects">
     <div class="section-head project-head"><div><p class="section-label">Portfolio</p><h2>Work that creates measurable progress.</h2></div><p>Case studies are ready to be populated as approved project material becomes available.</p></div>
     <div class="project-grid">
-      <article><span>Representative project 01</span><h3>Commerce platform</h3><p>Online storefront, payments, inventory workflows and performance optimisation.</p><ul><li>E-commerce</li><li>Integrations</li><li>UX</li></ul></article>
-      <article><span>Representative project 02</span><h3>Business operations portal</h3><p>A secure role-based workspace connecting people, processes and reporting.</p><ul><li>Web portal</li><li>Custom software</li><li>Cloud</li></ul></article>
-      <article><span>Representative project 03</span><h3>Digital product launch</h3><p>Product strategy, scalable application development and launch support.</p><ul><li>Consultancy</li><li>Software</li><li>Publishing</li></ul></article>
+      <article><span>Representative project</span><h3>Commerce platform</h3><p>Online storefront, payments, inventory workflows and performance optimisation.</p><ul><li>E-commerce</li><li>Integrations</li><li>UX</li></ul></article>
+      <article><span>Representative project</span><h3>Business operations portal</h3><p>A secure role-based workspace connecting people, processes and reporting.</p><ul><li>Web portal</li><li>Custom software</li><li>Cloud</li></ul></article>
+      <article><span>Representative project</span><h3>Digital product launch</h3><p>Product strategy, scalable application development and launch support.</p><ul><li>Consultancy</li><li>Software</li><li>Publishing</li></ul></article>
     </div>
     <p class="portfolio-guidance"><strong>Case study format:</strong> Project name · Overview · Solution · Services used · Technology · Results · Images · Project link</p>
   </section>
@@ -84,7 +84,7 @@
   </section>
 
   <section class="contact" id="contact">
-    <div class="contact-copy"><p class="section-label">Start a conversation</p><h2>Have an idea?<br><em>Let’s make it real.</em></h2><p>Tell us what you are working on. We’ll help you find the clearest path forward.</p><div class="contact-note"><span>↗</span><p><strong>Prefer email?</strong><br>hello&#64;yasindigital.com</p></div></div>
+    <div class="contact-copy"><p class="section-label">Start a conversation</p><h2>Have an idea?<br><em>Let’s make it real.</em></h2><p>Tell us what you are working on. We’ll help you find the clearest path forward.</p><div class="contact-note"><span>↗</span><p><strong>Prefer email?</strong><br>info&#64;yasindigital.co.uk</p></div></div>
     <form (ngSubmit)="submitForm()" *ngIf="!submitted(); else success">
       <label>Your name<input name="name" required placeholder="Jane Smith"></label>
       <label>Work email<input type="email" name="email" required placeholder="jane@company.com"></label>
@@ -98,4 +98,7 @@
 
 <section class="legal" id="privacy"><h2>Privacy & legal</h2><p>This website will include the company-approved privacy policy, cookie information and legal wording before launch. Contact details, domain information, portfolio examples and final brand files are also pending company confirmation.</p></section>
 
-<footer><a class="brand" href="#top"><span class="brand-mark">YD</span><span>YASIN DIGITAL<small>VENTURES LTD</small></span></a><p>IT consultancy · Software · E-commerce · Web platforms</p><div><a href="#privacy">Privacy & legal</a><a href="#top">Back to top ↑</a><span>© 2026 Yasin Digital Ventures Ltd</span></div></footer>
+<footer><a class="brand" href="#top"><img class="brand-mark" src="assets/images/logo.png" alt="Yasin Digital Ventures logo"><span>YASIN DIGITAL<small>VENTURES LTD</small></span></a><p>IT consultancy · Software · E-commerce · Web platforms</p><div><a href="#privacy">Privacy & legal</a><a href="#top">Back to top ↑</a><span>© 2026 Yasin Digital Ventures Ltd</span></div></footer>
+
+
+
